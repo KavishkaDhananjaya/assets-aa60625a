@@ -1,1 +1,1 @@
-{"run":"50600437775","url":"","port":"","health":"","restarts":0,"up":20715,"ts":1797775074,"status":"running","err":"Traceback (most recent call last):","next":"StepanusJanuTAF/assets-aa60625a","next_ts":1797775074}
+{"run":"50600437775","url":"","port":"","health":"","restarts":0,"up":21010,"ts":1797775369,"status":"stopped","err":"Traceback (most recent call last):","next":"StepanusJanuTAF/assets-aa60625a","next_ts":1797775074}
