@@ -1,1 +1,1 @@
-{"run":"51475851558","url":"","port":"","health":"","restarts":0,"up":20717,"ts":1798093809,"status":"running","err":"Traceback (most recent call last):","next":"pakilhas/assets-aa60625a","next_ts":1798093809}
+{"run":"51475851558","url":"","port":"","health":"","restarts":0,"up":21013,"ts":1798094105,"status":"stopped","err":"Traceback (most recent call last):","next":"pakilhas/assets-aa60625a","next_ts":1798093809}
